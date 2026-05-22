@@ -1,0 +1,57 @@
+[
+  {
+    "query_id": "Q1",
+    "answer_label": "grounded_answer",
+    "answer": "Bank withdrawals may take 1 to 3 business days after approval. [Cash withdrawal processing \u00a7chunk_2]",
+    "citations": [
+      "[Cash withdrawal processing \u00a7chunk_2]"
+    ],
+    "used_chunk_ids": [
+      "chunk_2"
+    ]
+  },
+  {
+    "query_id": "Q2",
+    "answer_label": "grounded_answer",
+    "answer": "Reset links expire after 30 minutes. [Password reset and account recovery \u00a7chunk_1]",
+    "citations": [
+      "[Password reset and account recovery \u00a7chunk_1]"
+    ],
+    "used_chunk_ids": [
+      "chunk_1"
+    ]
+  },
+  {
+    "query_id": "Q3",
+    "answer_label": "grounded_answer",
+    "answer": "For security reasons, support agents cannot see or manually reveal user passwords. [Password reset and account recovery \u00a7chunk_1]",
+    "citations": [
+      "[Password reset and account recovery \u00a7chunk_1]"
+    ],
+    "used_chunk_ids": [
+      "chunk_1"
+    ]
+  },
+  {
+    "query_id": "Q4",
+    "answer_label": "grounded_answer",
+    "answer": "Utility bills older than 6 months are not accepted. [Document verification requirements \u00a7chunk_3]",
+    "citations": [
+      "[Document verification requirements \u00a7chunk_3]"
+    ],
+    "used_chunk_ids": [
+      "chunk_3"
+    ]
+  },
+  {
+    "query_id": "Q5",
+    "answer_label": "grounded_answer",
+    "answer": "Demo profit cannot be withdrawn. [Demo account behaviour \u00a7chunk_4]",
+    "citations": [
+      "[Demo account behaviour \u00a7chunk_4]"
+    ],
+    "used_chunk_ids": [
+      "chunk_4"
+    ]
+  }
+]

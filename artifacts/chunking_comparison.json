@@ -1,0 +1,22 @@
+{
+  "strategies": [
+    {
+      "strategy": "paragraph",
+      "total_chunks": 4,
+      "top3_hit_rate": 1.0,
+      "hits": 5,
+      "partial_hits": 0,
+      "misses": 0,
+      "tradeoff": "Paragraph chunks preserve natural support passages and citations."
+    },
+    {
+      "strategy": "fixed_size",
+      "total_chunks": 210,
+      "top3_hit_rate": 1.0,
+      "hits": 5,
+      "partial_hits": 0,
+      "misses": 0,
+      "tradeoff": "Fixed-size chunks give more uniform windows but can split related facts."
+    }
+  ]
+}
